@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NEW (v2): light fade at the top of photos so the status bar and buttons stay readable -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient android:angle="270" android:startColor="#730C1E26" android:endColor="#000C1E26" />
+</shape>

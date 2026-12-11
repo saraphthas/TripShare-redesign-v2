@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NEW (v2): sun-yellow map pin with a white edge -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="36dp" android:height="44dp"
+    android:viewportWidth="36" android:viewportHeight="44">
+    <path android:fillColor="#FFFFFF" android:pathData="M18,0C8.06,0 0,8.06 0,18c0,13.5 18,26 18,26s18,-12.5 18,-26C36,8.06 27.94,0 18,0z"/>
+    <path android:fillColor="#F4BF6A" android:pathData="M18,3C9.72,3 3,9.72 3,18c0,10.9 15,22.2 15,22.2S33,28.9 33,18C33,9.72 26.28,3 18,3z"/>
+    <path android:fillColor="#1E4A5C" android:pathData="M18,12a6,6 0,1 0,0.01 0z"/>
+</vector>

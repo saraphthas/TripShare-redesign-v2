@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NEW (v2): cream sheet with rounded top that slides over a photo -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/ts_background" />
+    <corners android:topLeftRadius="28dp" android:topRightRadius="28dp" />
+</shape>

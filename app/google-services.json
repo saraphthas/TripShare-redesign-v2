@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "543297014287",
+    "firebase_url": "https://tripshare-7e04d-default-rtdb.firebaseio.com",
+    "project_id": "tripshare-7e04d",
+    "storage_bucket": "tripshare-7e04d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:543297014287:android:25710eb879828e09c7b17a",
+        "android_client_info": {
+          "package_name": "com.example.tripshare"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAv9l7sssREVqdhfrpdpQnSjf1Sg3Rq-Bk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

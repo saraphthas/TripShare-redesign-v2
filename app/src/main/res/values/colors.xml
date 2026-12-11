@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- CHANGED (v2): palette now comes from the TripShare logo.
+         Sun yellow and the slate blue of the plane and wordmark, on a warm cream. -->
+    <color name="ts_sun">#F4BF6A</color>              <!-- logo sun -->
+    <color name="ts_sun_dark">#E5A63E</color>         <!-- the "." in the wordmark -->
+    <color name="ts_sun_container">#FCEBCB</color>
+    <color name="ts_amber_text">#8A5A10</color>       <!-- yellow-family text that is readable on white -->
+    <color name="ts_blue">#4F819A</color>             <!-- logo plane -->
+    <color name="ts_primary">#2F6A82</color>          <!-- logo blue, a little deeper so text passes contrast -->
+    <color name="ts_primary_dark">#163C4B</color>
+    <color name="ts_ink">#1E4A5C</color>              <!-- buttons, bottom bar -->
+    <color name="ts_on_primary">#FFFFFF</color>
+    <color name="ts_primary_container">#DCEAF0</color>
+    <color name="ts_on_primary_container">#163C4B</color>
+    <color name="ts_background">#FBF8F2</color>
+    <color name="ts_surface">#FFFFFF</color>
+    <color name="ts_surface_variant">#F2ECE0</color>
+    <color name="ts_outline">#E6DED0</color>
+    <color name="ts_text">#1C1B1A</color>
+    <color name="ts_text_secondary">#6B6862</color>
+    <color name="ts_error">#B3261E</color>
+    <color name="ts_scrim_start">#D90C1E26</color>
+    <color name="ts_nav_inactive">#A9C3CF</color>
+
+    <!-- v1 names kept so nothing breaks -->
+    <color name="ts_accent">@color/ts_sun</color>
+    <color name="ts_on_accent">@color/ts_ink</color>
+    <color name="ts_accent_container">@color/ts_sun_container</color>
+    <color name="colorPrimary">@color/ts_primary</color>
+    <color name="colorPrimaryDark">@color/ts_primary_dark</color>
+    <color name="colorAccent">@color/ts_sun</color>
+    <color name="colorBlack">@color/ts_text</color>
+    <color name="colorWhite">#FFFFFF</color>
+</resources>

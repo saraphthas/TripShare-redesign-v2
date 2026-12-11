@@ -1,0 +1,65 @@
+<resources>
+    <string name="app_name">TripShare</string>
+    <!-- NEW: all screen text lives here instead of being hard-coded -->
+    <string name="tagline">Find ideas, plan your trip, meet travellers going your way.</string>
+    <string name="welcome_back">Welcome back</string>
+    <string name="create_account">Create your account</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="name">Your name</string>
+    <string name="log_in">Log in</string>
+    <string name="sign_up">Sign up</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="no_account">New to TripShare? Sign up</string>
+    <string name="have_account">Already have an account? Log in</string>
+    <string name="password_rule">At least 6 characters</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_new_post">Post</string>
+    <string name="nav_chats">Chats</string>
+    <string name="nav_profile">Profile</string>
+
+    <string name="new_post">New post</string>
+    <string name="add_photo">Tap to add a photo</string>
+    <string name="post_title">Title</string>
+    <string name="post_location">Location (city or place)</string>
+    <string name="post_description">What did you do? Any tips?</string>
+    <string name="publish">Share post</string>
+
+    <string name="search_hint">Search a city, country or idea</string>
+    <string name="empty_feed_title">No trips shared yet</string>
+    <string name="empty_feed_body">Be the first to post a place you loved.</string>
+    <string name="empty_search">No posts match that search yet.</string>
+    <string name="chats_coming">Chats are coming soon</string>
+    <string name="chats_coming_body">Soon you will be able to message travellers heading to the same place.</string>
+
+    <string name="edit_profile">Edit profile</string>
+    <string name="change_photo">Change profile photo</string>
+    <string name="change_name">Change name</string>
+    <string name="change_password">Change password</string>
+    <string name="log_out">Log out</string>
+    <string name="posts">Posts</string>
+    <string name="likes">Likes</string>
+
+    <string name="post_details">Post</string>
+    <string name="comments">Comments</string>
+    <string name="add_comment">Add a comment</string>
+    <string name="no_comments">No comments yet. Start the conversation.</string>
+    <!-- NEW (v2) -->
+    <string name="where_next">Where to next?</string>
+    <string name="from_travellers">From travellers</string>
+    <string name="destination_of_week">Destination of the week</string>
+    <string name="trending_now">Trending now</string>
+    <string name="rough_cost">Rough cost</string>
+    <string name="save">Save</string>
+    <string name="saved">Saved</string>
+    <string name="saved_toast">Saved to your profile</string>
+    <string name="unsaved_toast">Removed from saved</string>
+    <string name="posts_lower">posts</string>
+    <string name="places_lower">places</string>
+    <string name="likes_lower">likes</string>
+    <string name="add_photo_sub">Take a photo or choose one from your gallery</string>
+    <string name="osm_credit">© OpenStreetMap contributors</string>
+    <string name="no_saved">Tap the bookmark on any post to save it here for your next trip.</string>
+</resources>

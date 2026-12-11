@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <!-- NEW (v2): lets the OpenStreetMap map check for a connection before loading tiles -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- CHANGED: removed WRITE_EXTERNAL_STORAGE, READ_MEDIA_IMAGES and READ_MEDIA_VIDEO.
+         The Android photo picker does not need them, and asking for fewer permissions
+         builds trust (and makes Play Store review easier). -->
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.TripShare">
+        <!-- CHANGED: was @style/Theme.AppCompat.Light. Now the Material 3 TripShare theme. -->
+
+        <activity
+            android:name=".SplashScreen"
+            android:exported="true"
+            android:theme="@style/Theme.TripShare.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".LoginActivity" android:theme="@style/Theme.TripShare.Photo" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".RegistrationActivity" android:theme="@style/Theme.TripShare.Photo" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".DashboardActivity" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".EditProfilePage" android:exported="false" />
+        <!-- NEW -->
+        <activity android:name=".PostDetailsActivity" android:theme="@style/Theme.TripShare.Photo" android:windowSoftInputMode="adjustResize" />
+        <!-- CHANGED (v2): Log in, Sign up and Post details draw their photo behind the status bar -->
+
+        <!-- NEW: needed so the camera can save the photo it takes -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+    </application>
+
+</manifest>

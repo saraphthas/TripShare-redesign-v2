@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NEW (v2): TripShare logo lockup (vector mark + League Spartan wordmark) -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/logo"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:contentDescription="@string/app_name"
+    android:gravity="center_vertical"
+    android:orientation="horizontal">
+
+    <ImageView
+        android:id="@+id/logo_mark"
+        android:layout_width="34dp"
+        android:layout_height="34dp"
+        android:importantForAccessibility="no"
+        android:src="@drawable/ic_tripshare_logo" />
+
+    <TextView
+        android:id="@+id/logo_word"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:fontFamily="@font/league_spartan_extrabold"
+        android:importantForAccessibility="no"
+        android:includeFontPadding="false"
+        android:text="TripShare"
+        android:textColor="@color/ts_primary"
+        android:textSize="23sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/league_spartan_extrabold"
+        android:importantForAccessibility="no"
+        android:includeFontPadding="false"
+        android:text="."
+        android:textColor="@color/ts_sun_dark"
+        android:textSize="23sp" />
+</LinearLayout>
